@@ -36,7 +36,6 @@ making on-device inference fast, and checking that low-level C code does what it
 |---|---|---|
 | [fengshui-copilot](https://github.com/Relieq/fengshui-copilot) | Vietnamese RAG Q&A with a retrieve → grade → answer → rewrite graph, evaluated with Recall@k and MRR@k | LangGraph, Django, Supabase pgvector |
 | [GAN-Application](https://github.com/Relieq/GAN-Application) | DCGAN and PGGAN trained from scratch; PGGAN served over FastAPI, DCGAN exported to ONNX to run offline in the app | PyTorch, ONNX, Flutter |
-| [voice-of-student-mlops](https://github.com/Relieq/voice-of-student-mlops) | Canary deployment of a model service that rolls back automatically when error rate or p95 latency breaks its SLO | Docker, nginx, Gunicorn, Prometheus, Grafana |
 | [kruskal-mst-visualizer](https://github.com/Relieq/kruskal-mst-visualizer) | Step-by-step Kruskal MST with DSU and DFS cycle detection ([live demo](https://kruskal-mst-visualizer.vercel.app/)) | TypeScript, Sigma.js |
 | [Image-Retrieval](https://github.com/Relieq/Image-Retrieval) | Image search from pixel metrics (L1, L2, cosine) up to CLIP embeddings in a vector database | NumPy, Open-CLIP, ChromaDB |
 
